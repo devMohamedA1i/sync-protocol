@@ -1,0 +1,35 @@
+{
+  "name": "rt-sync-protocol",
+  "version": "0.1.0",
+  "description": "Pull/push delta sync protocol.",
+  "keywords": [
+    "typescript",
+    "realtime",
+    "sync",
+    "delta-sync",
+    "offline-first",
+    "conflict-resolution",
+    "state-machines"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "@types/node": "^22.0.0"
+  }
+}
